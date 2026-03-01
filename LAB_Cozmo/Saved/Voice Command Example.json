@@ -1,0 +1,207 @@
+[
+  {
+    "id": 0,
+    "type": "start",
+    "x": 400.0,
+    "y": 50.0,
+    "params": {
+      "loop_forever": false
+    },
+    "next_id": 1
+  },
+  {
+    "id": 1,
+    "type": "loop_start",
+    "x": 400.0,
+    "y": 170.0,
+    "params": {
+      "loop_id": "A",
+      "condition": "Voice Command",
+      "trigger_word": "wake up"
+    },
+    "next_id": 9
+  },
+  {
+    "id": 2,
+    "type": "loop_end",
+    "x": 400.0,
+    "y": 410.0,
+    "params": {
+      "loop_id": "A",
+      "repeats": 100
+    },
+    "next_id": 3
+  },
+  {
+    "id": 3,
+    "type": "mood",
+    "x": 400.0,
+    "y": 530.0,
+    "params": {
+      "mood": "idle",
+      "wait": false
+    },
+    "next_id": 6
+  },
+  {
+    "id": 4,
+    "type": "speech",
+    "x": 389.0,
+    "y": 770.0,
+    "params": {
+      "text": "Where am I",
+      "wait": true
+    },
+    "next_id": 10
+  },
+  {
+    "id": 5,
+    "type": "speech",
+    "x": 389.0,
+    "y": 1010.0,
+    "params": {
+      "text": "What is this place",
+      "wait": true
+    },
+    "next_id": 11
+  },
+  {
+    "id": 6,
+    "type": "loop_start",
+    "x": 400.0,
+    "y": 650.0,
+    "params": {
+      "loop_id": "b",
+      "condition": "Voice Command",
+      "trigger_word": "relax"
+    },
+    "next_id": 4
+  },
+  {
+    "id": 7,
+    "type": "loop_end",
+    "x": 389.0,
+    "y": 1610.0,
+    "params": {
+      "loop_id": "b",
+      "repeats": 10
+    },
+    "next_id": 15
+  },
+  {
+    "id": 8,
+    "type": "mood",
+    "x": 79.0,
+    "y": 1865.0,
+    "params": {
+      "mood": "sad",
+      "wait": true
+    },
+    "next_id": -1
+  },
+  {
+    "id": 9,
+    "type": "delay",
+    "x": 400.0,
+    "y": 290.0,
+    "params": {
+      "duration": 5.0
+    },
+    "next_id": 2
+  },
+  {
+    "id": 10,
+    "type": "delay",
+    "x": 389.0,
+    "y": 890.0,
+    "params": {
+      "duration": 1.0
+    },
+    "next_id": 5
+  },
+  {
+    "id": 11,
+    "type": "delay",
+    "x": 389.0,
+    "y": 1130.0,
+    "params": {
+      "duration": 1.0
+    },
+    "next_id": 12
+  },
+  {
+    "id": 12,
+    "type": "speech",
+    "x": 389.0,
+    "y": 1250.0,
+    "params": {
+      "text": "I cant move!",
+      "wait": true
+    },
+    "next_id": 13
+  },
+  {
+    "id": 13,
+    "type": "speech",
+    "x": 389.0,
+    "y": 1370.0,
+    "params": {
+      "text": "Why I cant move",
+      "wait": true
+    },
+    "next_id": 14
+  },
+  {
+    "id": 14,
+    "type": "delay",
+    "x": 389.0,
+    "y": 1490.0,
+    "params": {
+      "duration": 3.0
+    },
+    "next_id": 7
+  },
+  {
+    "id": 15,
+    "type": "speech",
+    "x": 389.0,
+    "y": 1730.0,
+    "params": {
+      "text": "Let me control my body",
+      "wait": true
+    },
+    "next_id": 16
+  },
+  {
+    "id": 16,
+    "type": "speech",
+    "x": 389.0,
+    "y": 1850.0,
+    "params": {
+      "text": "Please",
+      "wait": true
+    },
+    "next_id": 17
+  },
+  {
+    "id": 17,
+    "type": "delay",
+    "x": 389.0,
+    "y": 1970.0,
+    "params": {
+      "duration": 1.0
+    },
+    "next_id": 18
+  },
+  {
+    "id": 18,
+    "type": "speech",
+    "x": 389.0,
+    "y": 2090.0,
+    "params": {
+      "text": "Let me control",
+      "wait": true
+    },
+    "next_id": -1
+  }
+]

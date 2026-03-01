@@ -1,0 +1,11 @@
+pycozmo
+pyttsx3
+pydub
+numpy
+pygame
+pyaudio
+SpeechRecognition
+requests
+python-dotenv
+ollama
+mediapipe

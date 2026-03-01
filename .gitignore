@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment / Secrets
+.env
+
+# Generated audio files
+voices/
+
+# Debug / temp files
+debug_faces/
+debug_llm.log
+out.txttype
+out2.txt
+
+# Large binaries (download separately)
+ffmpeg.exe
+ffprobe.exe
+
+# ML models (auto-downloaded by face_tracker.py)
+*.tflite
+
+# User-specific settings
+tension_settings.json
+Keyboard Mause Control/settings.json
+
+# Node.js (LAB_Web)
+LAB_Web/node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

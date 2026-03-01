@@ -1,0 +1,77 @@
+[
+  {
+    "id": 0,
+    "type": "start",
+    "x": 400.0,
+    "y": 50.0,
+    "params": {
+      "loop_forever": false
+    },
+    "next_id": 1
+  },
+  {
+    "id": 1,
+    "type": "drive",
+    "x": 400.0,
+    "y": 170.0,
+    "params": {
+      "distance": 50.0,
+      "wait": true
+    },
+    "next_id": 2
+  },
+  {
+    "id": 2,
+    "type": "head",
+    "x": 400.0,
+    "y": 290.0,
+    "params": {
+      "level": 10,
+      "wait": true
+    },
+    "next_id": 3
+  },
+  {
+    "id": 3,
+    "type": "speech",
+    "x": 400.0,
+    "y": 410.0,
+    "params": {
+      "text": "Hi there!",
+      "wait": false
+    },
+    "next_id": 4
+  },
+  {
+    "id": 4,
+    "type": "mood",
+    "x": 400.0,
+    "y": 530.0,
+    "params": {
+      "mood": "happy",
+      "wait": true
+    },
+    "next_id": 5
+  },
+  {
+    "id": 5,
+    "type": "delay",
+    "x": 400.0,
+    "y": 650.0,
+    "params": {
+      "duration": 1.0
+    },
+    "next_id": 6
+  },
+  {
+    "id": 6,
+    "type": "mood",
+    "x": 400.0,
+    "y": 770.0,
+    "params": {
+      "mood": "sleep",
+      "wait": true
+    },
+    "next_id": -1
+  }
+]
