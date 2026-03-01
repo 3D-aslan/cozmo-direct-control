@@ -33,7 +33,7 @@ Built on [PyCozmo](https://github.com/zayfod/pycozmo), this project gives you fu
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/cozmo-direct-control.git
+git clone https://github.com/3D-aslan/cozmo-direct-control.git
 cd cozmo-direct-control
 ```
 
