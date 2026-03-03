@@ -10,11 +10,11 @@ Built on [PyCozmo](https://github.com/zayfod/pycozmo), this project gives you fu
 
 ### 🧠 LLM Voice Chat — Speak to Cozmo, he talks back and follows commands
 
-https://github.com/3D-aslan/cozmo-direct-control/raw/main/Media/Cozmo%20LLM.mp4
+https://github.com/user-attachments/assets/61ea07bf-1b65-4cd7-a50a-5f3607554c10
 
 ### 🎮 Direct Drive — Keyboard + Mouse Control with Camera Feed
 
-https://github.com/3D-aslan/cozmo-direct-control/raw/main/Media/Demo.mp4
+https://github.com/user-attachments/assets/4b4e400d-22bc-47d9-a8e9-916403b412a6
 
 ### 👁 Face Tracking — Cozmo follows your face
 
