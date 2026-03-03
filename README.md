@@ -6,6 +6,20 @@ Built on [PyCozmo](https://github.com/zayfod/pycozmo), this project gives you fu
 
 ---
 
+## 🎬 Demos
+
+### 🧠 LLM Voice Chat — Speak to Cozmo, he talks back and follows commands
+
+https://github.com/3D-aslan/cozmo-direct-control/raw/main/Media/Cozmo%20LLM.mp4
+
+### 🎮 Direct Drive — Keyboard + Mouse Control with Camera Feed
+
+https://github.com/3D-aslan/cozmo-direct-control/raw/main/Media/Demo.mp4
+
+### 👁 Face Tracking — Cozmo follows your face
+
+![Face Tracking Demo](Media/Cozmo%20face%20tracking.gif)
+
 ## ✨ Features
 
 | Feature | Description |
@@ -92,6 +106,43 @@ Cozmo can chat with you using either a **local LLM** (Ollama) or **cloud LLM** (
 - **From Control UI:** Click **"🧠 Start Ollama"** or **"✨ Start Gemini"** after connecting
 - **Standalone Ollama:** `python run_ollama.py`
 - **Standalone Gemini:** `python run_gemini.py`
+
+---
+
+## 🤖 How the LLM Prompt Works
+
+The LLM doesn't just chat — it **controls Cozmo's body** using a structured tag system defined in `COZMO_control.py`. The system prompt teaches the LLM to respond with special action tags that get parsed and executed in real-time.
+
+### Action Tags
+
+The LLM can use these tags in its responses:
+
+| Tag | What it does | Example |
+|-----|-------------|--------|
+| `[speechX:text]` | Speak with tension X (1=calm, 10=angry). Controls pitch, speed, volume | `[speech8:Get away from me!]` |
+| `[action:move:N]` | Move forward/backward N mm | `[action:move:500]` (forward 50cm) |
+| `[action:turn_left:N]` | Turn left N degrees | `[action:turn_left:90]` |
+| `[action:turn_right:N]` | Turn right N degrees | `[action:turn_right:180]` |
+| `[action:arm:N]` | Raise/lower arm (0=down, 10=up) | `[action:arm:10]` |
+| `[action:head:N]` | Look up/down (0=down, 10=up) | `[action:head:5]` |
+| `[face_tracking:true/false]` | Toggle face tracking on/off | `[face_tracking:true]` |
+| `[mood:TAG]` | Set mood animation (happy, angry, sad, idle, sleep, yawn) | `[mood:angry]` |
+
+### Example LLM Response
+
+When you say *"Move forward a little"*, the LLM might respond:
+```
+[mood:idle] [action:move:300] [speech5:Okay I am coming]
+```
+This gets parsed into: set mood to idle → drive 300mm forward → say "Okay I am coming" with tension 5.
+
+### Customizing the Personality
+
+Edit the `SYSTEM_PROMPT` variable in `COZMO_control.py` to change Cozmo's personality, behavior rules, and scenarios. You can:
+- Change how Cozmo talks (short answers, long answers, specific vocabulary)
+- Add scripted scenarios (e.g., "if the user asks X, respond with Y")
+- Adjust the mood and tone (friendly, sarcastic, aggressive, etc.)
+- Set memory rules for conversation history
 
 ---
 
